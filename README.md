@@ -1,66 +1,66 @@
-
+```html
 <div align="right">
-  <a href="README.es.md">
-    <img src="https://img.shields.io/badge/🇪🇸%20ESPAÑOL-164E63?style=for-the-badge&logoColor=white" alt="Ver en español" />
+  <a href="README.en.md">
+    <img src="https://img.shields.io/badge/🇬🇧%20ENGLISH-164E63?style=for-the-badge&logoColor=white" alt="View in English" />
   </a>
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:0F172A,100:164E63&text=IRENE%20MARTOS&fontColor=67E8F9&fontSize=55&fontAlignY=42&desc=CYBERSECURITY%20%2F%20BLUE%20TEAM%20%2F%20SOC&descSize=15&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,50:0F172A,100:164E63&text=IRENE%20MARTOS&fontColor=67E8F9&fontSize=55&fontAlignY=42&desc=CIBERSEGURIDAD%20%2F%20BLUE%20TEAM%20%2F%20SOC&descSize=15&descAlignY=62&animation=fadeIn" />
 
 <a href="https://github.com/IreneMartosTobarra">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=600&lines=Defensive+Security+%7C+Network+Analysis;Learning+Python+through+hands-on+projects;Building+my+path+into+Cybersecurity" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=600&lines=Seguridad+defensiva+%7C+An%C3%A1lisis+de+redes;Aprendiendo+Python+con+proyectos+pr%C3%A1cticos;Construyendo+mi+camino+en+ciberseguridad" alt="Introducción animada" />
 </a>
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=flat-square&logo=github)](https://github.com/IreneMartosTobarra)
+[![GitHub](https://img.shields.io/badge/GitHub-Perfil-0D1117?style=flat-square&logo=github)](https://github.com/IreneMartosTobarra)
 [![ISC2](https://img.shields.io/badge/ISC2-CC%20Certified-164E63?style=flat-square)](https://www.isc2.org/)
-[![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.freecodecamp.org/learn/python-v9/)
+[![Python](https://img.shields.io/badge/Python-Aprendiendo-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.freecodecamp.org/learn/python-v9/)
 
 </div>
 
 ---
 
-## `whoami`
+## `quién soy`
 
-I'm an aspiring cybersecurity professional with a background in software development, interested in defensive security, network analysis and security operations.
+Soy una profesional en formación en ciberseguridad, con experiencia en desarrollo de software e interés en la seguridad defensiva, el análisis de redes y las operaciones de seguridad.
 
-My focus is on learning by doing: investigating network traffic, documenting findings and developing practical programming skills.
+Mi enfoque se basa en aprender haciendo: investigar el tráfico de red, documentar hallazgos y desarrollar habilidades prácticas de programación.
 
-**Current target:** Junior SOC Analyst / Blue Team opportunities.
+**Objetivo actual:** oportunidades como Analista SOC Junior / Blue Team.
 
 ---
 
-## `01` / SECURITY LAB
+## `01` / LABORATORIO DE SEGURIDAD
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 PsExec Investigation
+### 🔎 Investigación PsExec
 
-**Network Forensics**
+**Análisis forense de redes**
 
-Investigating network evidence associated with potential lateral movement using PsExec.
+Investigación de evidencias de red relacionadas con un posible movimiento lateral mediante PsExec.
 
 `Wireshark` `SMB/SMB2` `NTLM`
 
-[VIEW INVESTIGATION ↗](https://github.com/IreneMartosTobarra/cybersecurity-portfolio/tree/main/network-forensics/psexec-lateral-movement)
+[VER INVESTIGACIÓN ↗](https://github.com/IreneMartosTobarra/cybersecurity-portfolio/tree/main/network-forensics/psexec-lateral-movement)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 Network Lab
+### 🌐 Laboratorio de redes
 
-**Network Analysis**
+**Análisis de redes**
 
-A practical lab exploring traffic capture, network protocols and port scanning in a local environment.
+Laboratorio práctico centrado en la captura de tráfico, los protocolos de red y el escaneo de puertos en un entorno local.
 
-`Networking` `Traffic Capture` `Nmap`
+`Redes` `Captura de tráfico` `Nmap`
 
-[VIEW LAB ↗](https://github.com/IreneMartosTobarra/lab_intro_lan)
+[VER LABORATORIO ↗](https://github.com/IreneMartosTobarra/lab_intro_lan)
 
 </td>
 </tr>
@@ -68,88 +68,77 @@ A practical lab exploring traffic capture, network protocols and port scanning i
 
 <div align="center">
 
-*More investigations and practical projects coming soon.*
+*Próximamente, nuevas investigaciones y proyectos prácticos.*
 
 </div>
 
 ---
 
-## `02` / TOOLKIT
+## `02` / HERRAMIENTAS
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logoColor=white" alt="Nmap" />
 <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-
 </div>
 
 ---
 
-## `03` / CERTIFICATIONS & LEARNING
+## `03` / CERTIFICACIONES Y FORMACIÓN
 
-| Program | Status |
+| Programa | Estado |
 |:--|:--|
-| ISC2 Certified in Cybersecurity (CC) | ✓ Certified |
-| Google Cybersecurity Professional Certificate | ✓ Completed |
-| Play It Safe: Manage Security Risks — Google | ✓ Completed |
-| CompTIA Security+ | In progress |
-| Python Certification — freeCodeCamp | In progress |
+| ISC2 Certified in Cybersecurity (CC) | ✓ Certificada |
+| Google Cybersecurity Professional Certificate | ✓ Completado |
+| Play It Safe: Manage Security Risks — Google | ✓ Completado |
+| CompTIA Security+ | En preparación |
+| Python Certification — freeCodeCamp | En preparación |
 
 ---
 
-## `04` / BEYOND THE KEYBOARD
+## `04` / MÁS ALLÁ DEL TECLADO
 
-Not everything I've learned comes from technology.
+No todo lo que he aprendido viene de la tecnología.
 
-🎓 **A different academic background**
+🎓 **Una trayectoria académica diferente**
 
-Before focusing on cybersecurity, I studied Primary Education, specialising in Physical Education. It helped me develop communication, organisation and problem-solving skills.
+Antes de centrarme en la ciberseguridad, estudié Magisterio de Educación Primaria, con especialización en Educación Física. Esta etapa me ayudó a desarrollar habilidades de comunicación, organización y resolución de problemas.
 
-🌍 **One year abroad**
+🌍 **Un año en el extranjero**
 
-I spent a year working in Ireland, gaining international professional experience and adapting to a different working environment.
+Pasé un año trabajando en Irlanda, adquiriendo experiencia profesional internacional y adaptándome a un entorno laboral diferente.
 
-💻 **Where I am now**
+💻 **Mi situación actual**
 
-I've completed Web Application Development (DAW) and I'm currently studying Multiplatform Application Development (DAM), while building my cybersecurity portfolio.
+He completado el ciclo de Desarrollo de Aplicaciones Web (DAW) y actualmente estoy estudiando Desarrollo de Aplicaciones Multiplataforma (DAM), mientras sigo construyendo mi portfolio de ciberseguridad.
 
 ---
 
-## `05` / CURRENT MISSION
+## `05` / OBJETIVOS ACTUALES
 
-- [ ] Build practical Python projects for security analysis.
-- [ ] Develop log analysis and incident investigation skills.
-- [ ] Continue preparing for CompTIA Security+.
-- [ ] Document reproducible labs with evidence and conclusions.
+- [ ] Desarrollar proyectos prácticos de Python orientados al análisis de seguridad.
+- [ ] Mejorar mis habilidades de análisis de logs e investigación de incidentes.
+- [ ] Continuar preparando la certificación CompTIA Security+.
+- [ ] Documentar laboratorios reproducibles con evidencias y conclusiones.
 
 ---
 
 <div align="center">
 
-### LET'S CONNECT
+### CONECTEMOS
 
 <a href="mailto:irenemoba1996@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20me-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contactar-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/IreneMartosTobarra">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-Sigue%20mi%20trabajo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <br><br>
 
-<sub>Learning continuously. Investigating carefully. Building securely.</sub>
-
-html
-<div align="center">
-
-<a href="README.es.md">
-  <img src="https://img.shields.io/badge/🇪🇸%20VER%20EN%20ESPAÑOL-164E63?style=for-the-badge&logoColor=white" alt="Ver en español" />
-</a>
+<sub>Aprendiendo continuamente. Investigando con rigor. Construyendo de forma segura.</sub>
 
 </div>
-
-
-</div>
+```
