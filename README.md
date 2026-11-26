@@ -1,7 +1,7 @@
-```html
+html
 <div align="right">
-  <a href="README.en.md">
-    <img src="https://img.shields.io/badge/🇬🇧%20ENGLISH-164E63?style=for-the-badge&logoColor=white" alt="View in English" />
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/🇬🇧%20ENGLISH-164E63?style=for-the-badge&logoColor=white" alt="Ver en inglés" />
   </a>
 </div>
 
@@ -68,7 +68,7 @@ Laboratorio práctico centrado en la captura de tráfico, los protocolos de red 
 
 <div align="center">
 
-*Próximamente, nuevas investigaciones y proyectos prácticos.*
+*Próximamente, más investigaciones y proyectos prácticos.*
 
 </div>
 
@@ -77,11 +77,13 @@ Laboratorio práctico centrado en la captura de tráfico, los protocolos de red 
 ## `02` / HERRAMIENTAS
 
 <div align="center">
+
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
 <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logoColor=white" alt="Nmap" />
 <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Linux-Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+
 </div>
 
 ---
@@ -112,33 +114,6 @@ Pasé un año trabajando en Irlanda, adquiriendo experiencia profesional interna
 
 💻 **Mi situación actual**
 
-He completado el ciclo de Desarrollo de Aplicaciones Web (DAW) y actualmente estoy estudiando Desarrollo de Aplicaciones Multiplataforma (DAM), mientras sigo construyendo mi portfolio de ciberseguridad.
+He completado el ciclo de Desarrollo de Aplicaciones Web (DAW) y actualmente estoy estudiando Desarrollo de Aplicaciones Multiplataforma (DAM), mientras construyo mi portfolio de ciberseguridad.
 
 ---
-
-## `05` / OBJETIVOS ACTUALES
-
-- [ ] Desarrollar proyectos prácticos de Python orientados al análisis de seguridad.
-- [ ] Mejorar mis habilidades de análisis de logs e investigación de incidentes.
-- [ ] Continuar preparando la certificación CompTIA Security+.
-- [ ] Documentar laboratorios reproducibles con evidencias y conclusiones.
-
----
-
-<div align="center">
-
-### CONECTEMOS
-
-<a href="mailto:irenemoba1996@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contactar-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://github.com/IreneMartosTobarra">
-  <img src="https://img.shields.io/badge/GitHub-Sigue%20mi%20trabajo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<br><br>
-
-<sub>Aprendiendo continuamente. Investigando con rigor. Construyendo de forma segura.</sub>
-
-</div>
-```
